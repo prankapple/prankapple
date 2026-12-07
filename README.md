@@ -21,6 +21,7 @@ I use GitHub to share my work, experiment with new ideas, and build things that 
 - **[StupidBenchmark](https://github.com/prankapple/stupidbenchmark)** — A benchmark to determine how stupid a AI model is.
 - **[DonutOS](https://github.com/prankapple/DonutOS)** — Best OS to install on old hardware.
 - **[OpenCompose](https://huggingface.co/opencompose)** — A simple AI organization
+- **[OpenFormat](https://github.com/prankapple/OpenFormat)** — Markdown, but made from scratch.
 
 ### Web & Hosting
 
