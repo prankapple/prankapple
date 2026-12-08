@@ -22,6 +22,7 @@ I use GitHub to share my work, experiment with new ideas, and build things that 
 - **[DonutOS](https://github.com/prankapple/DonutOS)** — Best OS to install on old hardware.
 - **[OpenCompose](https://huggingface.co/opencompose)** — A simple AI organization
 - **[OpenFormat](https://github.com/prankapple/OpenFormat)** — Markdown, but made from scratch.
+- **[Chartit](http://prankapple.is-a.dev/Chartit/)** — Make charts for AI benchmarks
 
 ### Web & Hosting
 
