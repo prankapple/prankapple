@@ -23,6 +23,7 @@ I use GitHub to share my work, experiment with new ideas, and build things that 
 - **[OpenCompose](https://huggingface.co/opencompose)** — A simple AI organization
 - **[OpenFormat](https://github.com/prankapple/OpenFormat)** — Markdown, but made from scratch.
 - **[Chartit](http://prankapple.is-a.dev/Chartit/)** — Make charts for AI benchmarks
+- **[Pretrain](https://github.com/prankapple/pretrain)** — A python lib to train AI models easily with almost no user-experience.
 
 ### Web & Hosting
 
