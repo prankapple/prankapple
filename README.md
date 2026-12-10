@@ -12,20 +12,19 @@ I use GitHub to share my work, experiment with new ideas, and build things that 
 
 ### Developer Tools
 
+- **[Pretrain](https://github.com/pretrain-lib)** — A python lib to train AI models easily with almost no user-experience.
+- **[OpenCompose](https://huggingface.co/opencompose)** — A simple AI organization
 - **[Alyxruntime](https://alyxruntime.github.io/)** — My own Jupyter runtime, designed to let you run Python environments remotely.
 - **[Taeda](https://github.com/taeda-lib)** — A torch utils library.
-- **[Arcovada](https://github.com/arcovada)** — Re-inventing the GPU.
-- **[Ramsteal](https://prankapple.is-a.dev/ramsteal/)** — Don't need your ram, give it to Ram Altman. (A ram stress test).
 - **[StupidBenchmark](https://github.com/prankapple/stupidbenchmark)** — A benchmark to determine how stupid a AI model is.
 - **[DonutOS](https://github.com/prankapple/DonutOS)** — Best OS to install on old hardware.
-- **[OpenCompose](https://huggingface.co/opencompose)** — A simple AI organization
-- **[OpenFormat](https://github.com/prankapple/OpenFormat)** — Markdown, but made from scratch.
-- **[Chartit](http://prankapple.is-a.dev/Chartit/)** — Make charts for AI benchmarks
-- **[Pretrain](https://github.com/pretrain-lib)** — A python lib to train AI models easily with almost no user-experience.
+
 
 ### Web & Hosting
 
 - **[Simplehost](https://simplehost.onrender.com)** — Free website hosting. It's back online!
+- **[Chartit](http://prankapple.is-a.dev/Chartit/)** — Make charts for AI benchmarks
+- **[Ramsteal](https://prankapple.is-a.dev/ramsteal/)** — Don't need your ram, give it to Ram Altman. (A ram stress test).
 
 ### Personal
 
