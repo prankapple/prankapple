@@ -1,7 +1,5 @@
 <div align="center">
 
-![profilepic](https://raw.githubusercontent.com/prankapple/prankapple.github.io/main/resc/profilepic.png)
-
 # Hello, fellow devs!
 
 </div>
