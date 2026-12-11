@@ -11,7 +11,7 @@ I use GitHub to share my work, experiment with new ideas, and build things that 
 ## Projects (the nicer ones)
 
 ### Developer Tools
-- **[Klyce](https://github.com/prankapple/klyce-1b)** — // Hollup lemme get the description
+- **[Klyce](https://github.com/prankapple/klyce-1b)** — A 1B param model trained on only a 10 series 8GB card.
 - **[Pretrain](https://github.com/pretrain-lib)** — A python lib to train AI models easily with almost no user-experience.
 - **[OpenCompose](https://huggingface.co/opencompose)** — A simple AI organization
 - **[Alyxruntime](https://alyxruntime.github.io/)** — My own Jupyter runtime, designed to let you run Python environments remotely.
