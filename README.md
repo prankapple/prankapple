@@ -8,10 +8,11 @@ My name is **Prankapple (Cory Jame)**. I'm a developer who enjoys experimenting 
 
 I use GitHub to share my work, experiment with new ideas, and build things that I find interesting.
 
+> Now I am working on [this](https://huggingface.co/interrobang-ai)
+
 ## Projects (the nicer ones)
 
 ### Developer Tools
-- **[Klyce](https://github.com/klyce)** — A AI organization I will be working on for some time.
 - **[Pretrain](https://github.com/pretrain-lib)** — A python lib to train AI models easily with almost no user-experience.
 - **[OpenCompose](https://huggingface.co/opencompose)** — A simple AI organization
 - **[Alyxruntime](https://alyxruntime.github.io/)** — My own Jupyter runtime, designed to let you run Python environments remotely.
