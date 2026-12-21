@@ -8,7 +8,7 @@ My name is **Prankapple (Cory Jame)**. I'm a developer who enjoys experimenting 
 
 I use GitHub to share my work, experiment with new ideas, and build things that I find interesting.
 
-> Now I am working on [this](https://huggingface.co/interrobang-ai)
+> Now I am working on [Interrobang AI](https://huggingface.co/interrobang-ai)
 
 ## Projects (the nicer ones)
 
