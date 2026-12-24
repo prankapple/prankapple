@@ -8,7 +8,7 @@ My name is **Prankapple (Cory Jame)**. I'm a developer who enjoys experimenting 
 
 I use GitHub to share my work, experiment with new ideas, and build things that I find interesting.
 
-> Now I am working on [Ave AI](https://huggingface.co/aveai) and the [Inexplicabilis](https://github.com/inexplicabilis)
+> Now I am working on [Ave AI](https://huggingface.co/aveai) and [Inexplicabilis](https://github.com/inexplicabilis)
 
 ## Projects (the nicer ones)
 
