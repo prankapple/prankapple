@@ -8,11 +8,12 @@ My name is **Prankapple (Cory Jame)**. I'm a developer who enjoys experimenting 
 
 I use GitHub to share my work, experiment with new ideas, and build things that I find interesting.
 
-> Now I am working on [4bricks AI](https://huggingface.co/4bricks) and [Inexplicabilis](https://github.com/inexplicabilis)
+> Now I am working on [4bricks AI](https://huggingface.co/4bricks), [Inexplicabilis](https://github.com/inexplicabilis) and [Firelike](https://github.com/firelikeml)
 
 ## Projects (the nicer ones)
 
 ### Developer Tools
+- **[Firelike](https://github.com/firelikeml)** — The PyTorch feel, built for speed. 
 - **[Inexplicabilis](https://github.com/inexplicabilis)** — Tools to work with AI models.
 - **[Pretrain](https://github.com/pretrain-lib)** — A python lib to train AI models easily with almost no user-experience.
 - **[OpenCompose](https://huggingface.co/opencompose)** — A simple AI organization
