@@ -25,8 +25,9 @@ I use GitHub to share my work, experiment with new ideas, and build things that 
 
 ### Web & Hosting
 
+- **[RevelionOnline](http://prankapple.is-a.dev/reveliononline/)** — Light virtual fireworks online. (in Romanian)
 - **[Simplehost](https://simplehost.onrender.com)** — Free website hosting. It's back online!
-- **[Chartit](http://prankapple.is-a.dev/Chartit/)** — Make charts for AI benchmarks
+- **[Chartit](http://prankapple.is-a.dev/Chartit/)** — Make charts for AI benchmarks.
 - **[Ramsteal](https://prankapple.is-a.dev/ramsteal/)** — Don't need your ram, give it to Ram Altman. (A ram stress test).
 
 ### Personal
